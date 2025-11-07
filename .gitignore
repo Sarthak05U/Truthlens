@@ -45,3 +45,5 @@ yarn-error.log*
 Thumbs.db
 # Service Account Keys
 *.json
+# Ignored folders
+Truthlens_Docs
